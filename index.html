@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riska Rilwan | Cyber Security Portfolio</title>
+    <meta name="description" content="Editorial Cyber Security portfolio for Riska Rilwan — ICT Undergraduate showcasing foundational security projects, technical skills, certifications, learning journey, resume, and content management." />
+    <meta property="og:title" content="Riska Rilwan | Cyber Security Portfolio" />
+    <meta property="og:description" content="Editorial Cyber Security portfolio for Riska Rilwan — Cyber Security, Technology, Programming, and Innovation." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.add('light');
+            document.documentElement.style.colorScheme = 'light';
+          } else {
+            document.documentElement.style.colorScheme = 'dark';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg-page)] text-[var(--text-secondary)] antialiased selection:bg-[#F5A623] selection:text-[#0D0D10] transition-colors duration-300">
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="sender_name" />
+      <input type="email" name="sender_email" />
+      <input type="text" name="subject" />
+      <textarea name="body"></textarea>
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
